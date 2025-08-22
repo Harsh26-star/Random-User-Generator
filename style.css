@@ -1,13 +1,20 @@
 body{
-    display: flex;
-    justify-content: center;
-    align-items: center;
     height: 100vh;
     background-color: #f4f4f4;
     font-family: Arial, Helvetica, sans-serif;
 }
 
+h1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
 .container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
     background: #fff;
     padding: 20px;
     border-radius: 10px;
@@ -22,7 +29,7 @@ img {
     margin-bottom: 15px;
 }
 
-button{
+#fetchUser{
     padding: 10px 20px;
     margin-top: 10px;
     background: #007bff;
@@ -32,6 +39,6 @@ button{
     cursor: pointer;
 }
 
-button:hover {
+#fetchUser:hover {
     background: #0056b3;
 }
